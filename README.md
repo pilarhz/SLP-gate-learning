@@ -34,6 +34,8 @@ For XOR and XNOR, the 1s lie on one diagonal and the 0s on the other, so no sing
 In order to solve these gates MLP (Multi-Layer Perceptron) is needed because its hidden layer allows it to combine several lines.
 
 ## Build & run
+
+'git clone https://github.com/pilarhz/SLP-gate-learning'
 Open `SLP-gate-learning.sln` in Visual Studio and run the project (Ctrl+F5).
 
 ## License
