@@ -36,6 +36,7 @@ In order to solve these gates MLP (Multi-Layer Perceptron) is needed because its
 ## Build & run
 
 `git clone https://github.com/pilarhz/SLP-gate-learning`
+
 Open `SLP-gate-learning.sln` in Visual Studio and run the project (Ctrl+F5).
 
 ## License
